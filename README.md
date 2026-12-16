@@ -1,14 +1,14 @@
-Oleksiy Poddubenskiy
+# Oleksiy Poddubenskiy
 Contact Information
 Phone : +3 8063 2500698
 E-mail : alexey2410@gmail.com
 
-Personal Data
+# Personal Data
 Year of birth: 24 october 1984
 Residence: Kharkov
-Objective
+# Objective
 Design and develop software as a Senior Java/ J2EE Developer
-Summary 
+# Summary 
 Experience in:
 Development, implementation, troubleshooting, testing, debugging, support enterprise applications.
 Development application in Struts, Servlets, JSP and Vaadin
@@ -18,11 +18,10 @@ Using Git, Tourtoise SVN and Tourtoise CVS for control versions
 Using JasperReport Server to build reports in different formats (XLS, PDF). 
 Strong Programming Skills in designing and implementation of multi-tier applications using Java, J2EE, JDBC, JSP, JSTL, HTML, JSF, Struts, JavaScript, Servlets, JavaBeans, CSS, XSLT, JAXB.
 Experience in working with BEA Web Logic, Apache Tomcat, Resin application servers and Karaf OSGi container
-
-Education
+# Education
 2001-2007 National University of Ukraine “KhPI” 
 Specialist in Computer Science
-Technical Skills
+# Technical Skills
 
 Programming Languages/ Technologies
 Java, SQL, JavaScript
@@ -50,7 +49,6 @@ Containerization: Docker, Docker-Compose
 Access and authorisation management: KeyCloak, OAuth2
 Data analysis: ELK Stack
 Software Structure and Architecture: Dependency injection, Design patterns, Architecture patterns;
-
 DBS
 Oracle, MySQL, PosgreSQL
 Methodologies
@@ -60,9 +58,9 @@ mentoring
 Development Tools
 IntelliJ IDEA, pgAdmin, JMeter, JProfiller, Postman, Jira
 
-Certifications
+# Certifications
 CX310-065 – Oracle Certified Professional, Java SE 6 Programmer 2011
-Languages
+# Languages
 English – reading intermediate, writing intermediate, speaking intermediate
 Ukrainian - native
 
